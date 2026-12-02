@@ -3,10 +3,10 @@
 Summary:	A GNU utility for monitoring a program's use of system resources
 Name:		time
 Version:	1.10
-Release:	1
+Release:	2
 License:	GPL
 Group:		Monitoring
-URL:		https://www.gnu.org/directory/GNU/time.html
+URL:		https://www.gnu.org/software/time/time.html
 Source0:	http://ftp.gnu.org/pub/gnu/time/%{name}-%{version}.tar.gz
 BuildSystem:	autotools
 BuildRequires:	autoconf
